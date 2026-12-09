@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 import { Slideshow } from "@/components/slideshow";
-import { LeadForm } from "@/components/lead-form";
+import { HubSpotForm } from "@/components/hubspot-form";
 
 const img = (name: string) => `/images/${name}`;
 
@@ -307,7 +307,7 @@ export default function Home() {
         </Reveal>
         <Reveal className="mt-14 grid overflow-hidden rounded-[40px] md:grid-cols-2">
           <div className="flex items-center justify-center bg-brand p-8 md:p-14">
-            <LeadForm />
+            <HubSpotForm />
           </div>
           <div className="relative min-h-[400px] md:min-h-[641px]">
             <Image src={img("MONTSE-C.jpg")} alt="Fachada Niza" fill sizes="(min-width: 768px) 640px, 100vw" className="object-cover" />
