@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #fa5700;
+  --color-forest: #0a6b56;
+  --color-ink: #272727;
+  --color-body: #5f5f5f;
+  --color-mist: #ececec;
+  --color-accent-red: #f43b3b;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --container-site: 80rem;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-white font-sans text-[17.6px] leading-[1.6] text-body antialiased;
+  }
+  h1, h2, h3, h4, h5 { @apply font-display; }
+}
+
+@utility btn {
+  @apply inline-flex items-center gap-2 rounded-full px-6 py-4 font-display text-base leading-none font-bold transition-all duration-300;
+}
